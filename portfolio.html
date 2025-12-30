@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pooja K | Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: rgb(0, 0, 60);
+      color: white;
+    }
+
+    /* Navigation Bar */
+    nav {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      height: 80px;
+      background-color: rgb(4, 4, 32);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+    }
+
+    nav ul li {
+      list-style: none;
+      margin: 0 23px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      font-size: 1.1rem;
+      color: aqua;
+    }
+
+    .left {
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+
+    /* Home Section */
+    .firstSection {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      margin: 50px 0;
+      flex-wrap: wrap;
+    }
+
+    .firstSection > div {
+      width: 40%;
+    }
+
+    .leftSection {
+      font-size: 2.3rem;
+      line-height: 1.4;
+    }
+
+    .rightSection img {
+      width: 80%;
+      border-radius: 10px;
+      margin: 30px 0;
+    }
+
+    .purple {
+      color: rgb(170, 107, 228);
+    }
+
+    #element {
+      color: rgb(170, 107, 228);
+    }
+
+    /* About Section */
+    #about {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    #about h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: aqua;
+    }
+
+    #about p {
+      width: 70%;
+      margin: auto;
+      font-size: 1.2rem;
+      line-height: 1.8;
+    }
+
+    /* Skills Section */
+    #skills {
+      padding: 80px 20px;
+      background-color: rgb(10, 10, 40);
+      text-align: center;
+    }
+
+    #skills h1 {
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+      color: aqua;
+    }
+
+    .skills-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .skill-card {
+      background-color: rgb(25, 25, 80);
+      padding: 20px;
+      border-radius: 10px;
+      width: 220px;
+      transition: transform 0.3s;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-5px);
+    }
+
+    /* Projects Section */
+    #projects {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    #projects h1 {
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+      color: aqua;
+    }
+
+    .projects-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .project-card {
+      background-color: rgb(25, 25, 80);
+      padding: 20px;
+      border-radius: 10px;
+      width: 300px;
+      transition: transform 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+    }
+
+    /* Contact Section */
+    #contact {
+      padding: 80px 20px;
+      background-color: rgb(10, 10, 40);
+      text-align: center;
+    }
+
+    #contact h1 {
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+      color: aqua;
+    }
+
+    #contact p {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    #contact a {
+      color: aqua;
+      text-decoration: none;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: rgb(4, 4, 32);
+      color: gray;
+      font-size: 0.9rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .firstSection {
+        flex-direction: column;
+      }
+
+      .firstSection > div {
+        width: 80%;
+        text-align: center;
+      }
+
+      .leftSection {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <nav>
+      <div class="left">Pooja's Portfolio</div>
+      <div class="right">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <!-- Home Section -->
+    <section id="home" class="firstSection">
+      <div class="leftSection">
+        Hi, My name is <span class="purple">Pooja K</span>
+        <div>and I am a passionate</div>
+        <div>Web Developer</div>
+        <span id="element"></span>
+      </div>
+
+      <div class="rightSection">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0xSxrRClNOVNAe0jZWUgAx5E_qwMUWOU2PQ&s"
+          alt="Pooja Developer Photo">
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <h1>About Me</h1>
+      <p>
+        I’m <span class="purple">Pooja Kochalapurmath</span>, a passionate and creative Frontend Developer with strong
+        skills in <b>HTML, CSS, Java, JavaScript, and React.js</b>. I enjoy designing and building responsive, user-friendly
+        web applications that create great user experiences. I’m currently pursuing my degree at
+        <b>Angadi Institute of Technology and Management</b> and seeking opportunities to grow my skills in web
+        development.
+      </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <h1>Skills</h1>
+      <div class="skills-container">
+        <div class="skill-card">
+          <h3>HTML & CSS</h3>
+          <p>Good knowledge on HTML attributes and tags.<br>Strong understanding of CSS properties and layouts.</p>
+        </div>
+        <div class="skill-card">
+          <h3>JavaScript</h3>
+          <p>Experience with DOM manipulation and event handling.<br>Used arrays, objects, and functions effectively.</p>
+        </div>
+        <div class="skill-card">
+          <h3>React.js</h3>
+          <p>Built reusable components with JSX and props.<br>Handled data and UI with hooks and states.</p>
+        </div>
+        <div class="skill-card">
+          <h3>Java</h3>
+          <p>Good in OOPs concepts like inheritance, encapsulation, and polymorphism.<br>Understanding of method overloading and overriding.</p>
+        </div>
+        <div class="skill-card">
+          <h3>SQL</h3>
+          <p>Proficient in queries and joins.<br>Knowledge of database design and management.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h1>Projects</h1>
+      <div class="projects-container">
+        <div class="project-card">
+          <h3>E-Commerce Platform</h3>
+          <p>Developed using React.js and Node.js with features like product listing, cart management, and real-time updates.</p>
+        </div>
+        <div class="project-card">
+          <h3>Portfolio Website</h3>
+          <p>Designed a personal responsive portfolio with smooth navigation and animation using Typed.js.</p>
+        </div>
+        <div class="project-card">
+          <h3>Interactive Web App</h3>
+          <p>Created a dynamic app using HTML, CSS, and JavaScript that adapts to user interaction responsively.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+   
+<section id="contact">
+  <h1>Contact Me</h1>
+  <p>📞 <a href="tel:9353662156">9353662156</a></p>
+  <p>📧 <a href="mailto:kkpooja112@gmail.com">kkpooja112@gmail.com</a></p>
+  <p>🔗 <a href="https://www.linkedin.com/in/pooja-k-k-poo9353" target="_blank">LinkedIn</a></p>
+  <p>💻 <a href="https://github.com/pooja-kk" target="_blank">GitHub</a></p>
+</section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Pooja Kochalapurmath | All Rights Reserved
+  </footer>
+
+
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script>
+    var typed = new Typed('#element', {
+      strings: ['with strong skills in HTML/CSS, Java, JavaScript, and React.js.'],
+      typeSpeed: 50,
+      backSpeed: 25,
+      loop: true
+    });
+  </script>
+</body>
+</html>
